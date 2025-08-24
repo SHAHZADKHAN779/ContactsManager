@@ -1,0 +1,40 @@
+﻿@model ContactsManager.Models.Contact
+
+<h2 class="text-center text-danger">Delete Contact</h2>
+
+<h4 class="text-center">⚠️ Kya aap sure hain is contact ko delete karna chahte hain?</h4>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <table class="table table-bordered" style="width:60%; margin:auto;">
+
+        <tr>
+            <th>Name</th>
+            <td>@Model.Name</td>
+        </tr>
+
+        <tr>
+            <th>Email</th>
+            <td>@Model.Email</td>
+        </tr>
+
+        <tr>
+            <th>Phone</th>
+            <td>@Model.Phone</td>
+        </tr>
+
+        <tr>
+            <th>Address</th>
+            <td>@Model.Address</td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="text-center">
+                <button type="submit" class="btn btn-danger">🗑️ Delete</button>
+                <a asp-action="Index" class="btn btn-secondary">❌ Cancel</a>
+            </td>
+        </tr>
+
+    </table>
+</form>

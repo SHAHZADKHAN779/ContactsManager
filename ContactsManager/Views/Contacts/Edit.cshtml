@@ -1,0 +1,41 @@
+﻿@model ContactsManager.Models.Contact
+
+<h1 class="text-center">Update Contact</h1>
+
+<form asp-action="Edit" method="post">
+    <input asp-for="Id" type="hidden"/>
+
+    <table>
+
+        <tr>
+            <td><label asp-for="Name"></label></td>
+            <td><input asp-for="Name" class="form-control"/><span asp-validation-for="Name" style="color:red"></span></td>
+        </tr>
+
+         <tr>
+            <td><label asp-for="Email"></label></td>
+            <td><input asp-for="Email" class="form-control"/><span asp-validation-for="Email" style="color:red"></span></td>
+        </tr>
+         <tr>
+            <td><label asp-for="Phone"></label></td>
+            <td><input asp-for="Phone" class="form-control"/><span asp-validation-for="Phone" style="color:red"></span></td>
+        </tr>
+         <tr>
+            <td><label asp-for="Address"></label></td>
+            <td><input asp-for="Address" class="form-control"/><span asp-validation-for="Address" style="color:red"></span></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td><button type="submit">Save</button></td>
+        </tr>
+
+    </table>
+
+</form>
+
+            @section Scripts
+            {
+@{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+            }
