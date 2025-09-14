@@ -1,0 +1,86 @@
+﻿@model List<ContactsManager.Models.Contact>
+
+<style>
+    body {
+        /* Gradient Background */
+        background: linear-gradient(to right, #f7797d, #FBD786, #C6FFDD);
+
+        /* Thoda Stylish Feel */
+        min-height: 100vh;
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    h1 a{
+        text-decoration: none;
+    }
+
+
+    .table {
+        border-radius: 12px;
+        box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .btn {
+        border-radius: 8px;
+    }
+</style>
+
+
+    <h1 class="text-center"><a asp-action="Index">Contacts List</a></h1>
+
+<form asp-action="Index" method="get" class="text-center mb-3">
+    <input type="text" name="search" placeholder="Search By Name Or Email" class="form-control" style="width:300px; display:inline-block;"  value="@Context.Request.Query["search"]"/>
+    <button type="submit" class="btn btn-primary">Search</button>
+</form>
+
+<table class="table table-bordered" style="background:linear-gradient(to right, #FFFFFF, #6DD5FA, #2980B9)">
+
+        <thead>
+
+            <tr>
+
+                <th>S.No</th>
+                <th>
+                   <a name="sort" asp-action="Index" asp-route-sortOrder="@ViewBag.NameSort" asp-route-search="@Context.Request.Query["search"]">Name</a>
+                </th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Address</th>
+                <th>Action</th>
+                
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            @{
+               int sno = 1;
+
+                @foreach (var contact in Model)
+                {
+                <tr>
+                    <td>@sno</td>
+                    <td>@contact.Name</td>
+                    <td>@contact.Email</td>
+                    <td>@contact.Phone</td>
+                    <td>@contact.Address</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@contact.Id" class="btn bg-warning">Edit</a>
+                        <a asp-action="Delete" asp-route-id="@contact.Id" class="btn btn-danger">Delete</a>
+                    </td>
+                </tr>
+                sno++;
+            }
+        }
+
+        </tbody>
+
+    </table>
+
+                <p class="text-center">
+                    <a asp-action="Create" class="btn btn-success">Create New Contact</a>
+                </p>
+
+                
