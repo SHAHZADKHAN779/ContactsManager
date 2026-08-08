@@ -1,18 +1,18 @@
-﻿using ContactsManager.Models;
-using ContactsManager.Controllers;
+﻿using ContactsManager.Controllers;
+using ContactsManager.Models;
 
 namespace ContactsManager.Data
 {
-	public interface IContactRepository
-	{
-		List <Contact> GetAll();
+    public interface IContactRepository
+    {
+        List<Contact> GetAll();
 
-		Contact? GetById(int id);
+        Contact? GetById(int id);
 
-		void Add(Contact contact);
+        void Add(Contact contact);
 
-		void Update(Contact contact);
+        void Update(Contact contact);
 
-		void Delete(int id);
-	}
+        void Delete(int id);
+    }
 }

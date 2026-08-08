@@ -1,10 +1,5 @@
-using ContactsManager.Data;
-using ContactsManager.Models;
-using ContactsManager.Controllers;
-
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddSingleton<IContactRepository, FakeDataBaseRepository>();
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 
@@ -27,6 +22,6 @@ app.UseAuthorization();
 
 app.MapControllerRoute(
     name: "default",
-    pattern: "{controller=Contacts}/{action=Index}/{id?}");
+    pattern: "{controller=Home}/{action=Index}/{id?}");
 
 app.Run();

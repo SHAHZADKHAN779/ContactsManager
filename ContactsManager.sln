@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36327.8 d17.14
+VisualStudioVersion = 17.14.37411.7 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactsManager", "ContactsManager\ContactsManager.csproj", "{D0419B04-0341-42B1-AF62-A46FF7D7FB8D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ContactsManager", "ContactsManager\ContactsManager.csproj", "{C994A9C0-4EA9-4CE9-974F-843181ADEB7B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,15 +11,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{D0419B04-0341-42B1-AF62-A46FF7D7FB8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{D0419B04-0341-42B1-AF62-A46FF7D7FB8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{D0419B04-0341-42B1-AF62-A46FF7D7FB8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{D0419B04-0341-42B1-AF62-A46FF7D7FB8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C994A9C0-4EA9-4CE9-974F-843181ADEB7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C994A9C0-4EA9-4CE9-974F-843181ADEB7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C994A9C0-4EA9-4CE9-974F-843181ADEB7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C994A9C0-4EA9-4CE9-974F-843181ADEB7B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {43EAF893-5331-4C5C-A2B9-FED14D07BBA4}
+		SolutionGuid = {13A55EA4-248C-4ED0-997A-03261B1C555A}
 	EndGlobalSection
 EndGlobal
